@@ -10,4 +10,4 @@
 - Root is an array of dictionaries.
 - Each dictionary is a task configurations. Dictionary must contain at least key `type` with value type `String` describing type task. Other key-value pairs depend on task type.
 - Currently available tasks:
-  - `color`: Generate Swift code for colors from `xxx.xcassets`, also create ColorList to pick in UI Editor.
+  - [`color`](https://github.com/soleilpqd/CodeGen/wiki/Color-task): Generate Swift code for colors from `xxx.xcassets`, also create ColorList to pick in UI Editor.
