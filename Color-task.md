@@ -11,10 +11,12 @@ Search any `.colorset` from specified path and generate Swift code for colors. I
 
 Example:
 
-> type: color
-> input: MyProject/Assets.xcassets
-> outout: MyProject/Common/MyColors.swift
-> list:
+```
+type: color
+input: MyProject/Assets.xcassets
+outout: MyProject/Common/MyColors.swift
+list:
+```
 
 ## Usage:
 
