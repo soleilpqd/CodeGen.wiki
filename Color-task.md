@@ -5,9 +5,11 @@ Search any `.colorset` from specified path and generate Swift code for colors. I
 ## `codegen.plist` dictionary key-value pairs:
 
 - `type`: = `color`
-- `input`: required, type `String`, reference path from project root folder; folder where to begin search for `.colorset`.
+- `input`: optional, type `String`, reference path from project root folder; `.xcassets` bundle which contains `.colorset`.
 - `output`: required, type `String`, reference path from project root folder; file to write output.
 - `list`: optional, type `String`. Name of ColorList will be created. If it is empty, name of `.xcodeproj` will be used (eg. `xxx` from `xxx.xcodeproj`). Don't add this key if you don't want to create ColorList.
+- `check_use`: optional, type `Boolean`; if `YES`, search in `swift` files to check that the generated color is used.
+- `check_same`: optional, type `Boolean`; if `YES`, check that 2 colors have same components values.
 
 Example:
 
@@ -22,7 +24,7 @@ list:
 
 - Edit `codegen.plist` as above.
 - Create new swift file as `output`.
-- Add `colorset` under `input`. If your project support only iOS 11, you can use the default `Assests.xcassets` for `input`. Otherwise, I suggest to create new `Colors.xcassets` into project (but uncheck **Target** to exclude it from build).
+- Add `colorset` under `input`. `input` may be the default `Assests.xcassets` or a separated `xcassets` bundle. Note that the output may be diffent if the `input` is included in target or not.
 - Build project. Color Swift code now is created into the `output` file (its content is replaced, so don't edit it manually).
 - Color Swift code of each color is a computed property of `UIColor` extension. Its name is build with format `<Class Prefix>.lowercase + ColorSet.Name.removeSpaceChar`. You can find `Class prefix` in **Project Settings** tab **General** (generated code also uses **Tab Width** & **Indent Width** from there to make indentation). ColorSet name should not contain special characters (but can contain Space) and should be capitalized.
 - If your project supports only iOS 11, you can use directly Color Name in UI Editor.
