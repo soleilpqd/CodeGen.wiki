@@ -29,7 +29,7 @@ Check `Sample` project for example.
 - Edit `codegen.plist` as above.
 - Create new swift file as `output`.
 - Add `colorset` under `input`. `input` may be the default `Assests.xcassets` or a separated `xcassets` bundle. Note that the output may be diffent if the `input` is included in target or not.
-- Build project. Color Swift code now is created into the `output` file (its content is replaced, so don't edit it manually).
+- Build project. Swift code now is created into the `output` file (its content is replaced, so don't edit it manually).
 - Color Swift code of each color is a computed property of `UIColor` extension. Its name is build with format `<Class Prefix>.lowercase + ColorSet.Name.removeSpaceChar`. You can find `Class prefix` in **Project Settings** tab **General** (generated code also uses **Tab Width** & **Indent Width** from there to make indentation). ColorSet name should not contain special characters (but can contain Space) and should be capitalized.
 - If your project supports only iOS 11, you can use directly Color Name in UI Editor.
 - Otherwise, you should specify `list` in `codegen.plist`. In UI Editor, click on Color button to show **Color Picker** dialog as tradition, navigate to 3rd tab, select Color List in drop-down button (you may have to restart **Xcode** to new-created ColorList appear).
