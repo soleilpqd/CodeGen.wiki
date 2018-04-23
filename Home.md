@@ -11,3 +11,9 @@
 - Each dictionary is a task configurations. Dictionary must contain at least key `type` with value type `String` describing type task. Other key-value pairs depend on task type.
 - Currently available tasks:
   - [`color`](https://github.com/soleilpqd/CodeGen/wiki/Color-task): Generate Swift code for colors from `xxx.xcassets`, also create ColorList to pick in UI Editor.
+  - [`resource`](https://github.com/soleilpqd/CodeGen/wiki/Resource-task): Generate Swift code to access path/url of resource files.
+  - [`string`](https://github.com/soleilpqd/CodeGen/wiki/String-task): Generate Swift code from Strings file to get `String`/`NSAttributedString`/`URL`/`enum`.
+
+## `Sample` project:
+
+This is the example of app outputs but not configured the script to auto-generate. To generate code, run directly the `CodeGen` project from Xcode.
