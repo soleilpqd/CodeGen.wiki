@@ -21,4 +21,4 @@ Check `Sample` project for example.
 
 - Edit `codegen.plist` as above.
 - Create new swift file as `output`.
-- Build project. Color Swift code now is created into the `output` file (its content is replaced, so don't edit it manually).
+- Build project. Swift code now is created into the `output` file (its content is replaced, so don't edit it manually).
