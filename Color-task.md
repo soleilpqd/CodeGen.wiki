@@ -1,5 +1,3 @@
-# Color task
-
 Search any `.colorset` from specified path and generate Swift code for colors. It create ColorList to allow pick color in UI Editor if `codegen.plist` has configuration.
 
 ## `codegen.plist` dictionary key-value pairs:
