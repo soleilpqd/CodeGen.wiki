@@ -14,6 +14,10 @@ Create `String` `static` computed `var`/URL/`enum` from `.strings` file.
 - `bases`: optional for `output_type` `url` only, type `Dictionary [String: String]`. Dictionary key is prefix and dictionary value is base domain. If string key has the prefix, the result URL is made by domain + string content.
 - `names`: required for `output_type` `enum`, type `Dictionary [String: String]`. Dictionary key is the `enum` name (app will append class prefix in generated code). App generates a `enum` `case` for each String key having the prefix (app removes the prefix in `case` name).
 
+## Output:
+
+Check `Sample` project for example.
+
 ## Usage:
 
 - Edit `codegen.plist` as above.
