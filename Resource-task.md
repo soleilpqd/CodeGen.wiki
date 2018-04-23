@@ -1,5 +1,3 @@
-# Resource task
-
 Create `Struct` to get ulr/path from resource files in `Copy Bundle Resources` building phase.
 
 ## `codegen.plist` dictionary key-value pairs:
