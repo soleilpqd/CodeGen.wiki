@@ -13,6 +13,7 @@
   - [`color`](https://github.com/soleilpqd/CodeGen/wiki/Color-task): Generate Swift code for colors from `xxx.xcassets`, also create ColorList to pick in UI Editor.
   - [`resource`](https://github.com/soleilpqd/CodeGen/wiki/Resource-task): Generate Swift code to access path/url of resource files.
   - [`string`](https://github.com/soleilpqd/CodeGen/wiki/String-task): Generate Swift code from Strings file to get `String`/`NSAttributedString`/`URL`/`enum`.
+  - `image_usage`: check that images name in `#imageLiteral(resourceName: "...")` and `UIImage(named: "...")` exits; check images in `Copy Bundle Resources` phase (`.jpg`, `.png`) and image asset in `.xcassets` bundle is used in these 2 functions.
 
 ## `Sample` project:
 
