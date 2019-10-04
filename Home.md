@@ -15,6 +15,7 @@
   - [`string`](https://github.com/soleilpqd/CodeGen/wiki/String-task): Generate Swift code from Strings file to get `String`/`NSAttributedString`/`URL`/`enum`.
   - `image_usage`: check that images name in `#imageLiteral(resourceName: "...")` and `UIImage(named: "...")` exits; check images in `Copy Bundle Resources` phase (`.jpg`, `.png`) and image asset in `.xcassets` bundle is used in these 2 functions.
   - [`xib`](https://github.com/soleilpqd/CodeGen/wiki/Storyboad-and-Xib-task): Create func to load view from Storyboard; enum of Storyboard & Xib name; also cell/segue identifier enum found in storyboard.
+  - [`assets`](https://github.com/soleilpqd/CodeGen/wiki/Assets-task): map your (image) assets in `.xcassets` bundle into `struct` source code.
 
 ## `Sample` project:
 
