@@ -20,7 +20,13 @@ list:
 
 ## Output:
 
+### Color:
+
 Create `Struct` under `extension UIColor`. A `Struct` is generated for each assets folder. `Struct` may be nested as structure of assets folders. Only child `Struct` of `UIColor` has prefix from project class prefix.
+
+### Color2:
+
+Create `struct` same as **Color** above (but not under `UIColor` extension). Add a flag that allows you to force `struct` to return color by appearance mode (light, dark).
 
 Check `Sample` project for example.
 
